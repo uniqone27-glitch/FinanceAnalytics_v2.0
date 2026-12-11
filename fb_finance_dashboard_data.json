@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "appDataVersion": "v35",
-  "exportedAt": "2026-12-11T05:10:01.730Z",
+  "appDataVersion": "v39",
+  "exportedAt": "2026-12-11T05:17:11.662Z",
   "fileName": "FB Global Online Department Finance_raw data_v1.2_261012.xlsx",
   "rows": [
     {
@@ -34223,7 +34223,7 @@
       "sourceRow": 2287,
       "date": "2026-11-01",
       "month": "2026-11",
-      "business": "퍼니플러스",
+      "business": "에프비글로벌",
       "brand": "퍼니츠",
       "payment": 0,
       "refund": 0,
@@ -34238,7 +34238,7 @@
       "sourceRow": 2288,
       "date": "2026-11-01",
       "month": "2026-11",
-      "business": "퍼니플러스",
+      "business": "에프비글로벌",
       "brand": "퍼니츠",
       "payment": 0,
       "refund": 0,
